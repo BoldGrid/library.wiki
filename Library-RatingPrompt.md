@@ -19,7 +19,7 @@ Please see BoldGrid Backup's /includes/config/config.rating-prompt.php as an exa
 
 
 **Example**
-# Init the classes - https://github.com/BoldGrid/boldgrid-backup/blob/dev/admin/class-boldgrid-backup-admin-core.php#L654-L662
-# When an event happens, add 1 to the counter - https://github.com/BoldGrid/boldgrid-backup/blob/dev/admin/class-boldgrid-backup-admin-core.php#L1874
-## In the Activity class' add() method, it will add a rating prompt if the threshold has been reached - https://github.com/BoldGrid/library/blob/dev/src/Library/Activity.php#L89-L91
-## The threshold is defined in a config file like this - https://github.com/BoldGrid/boldgrid-backup/blob/dev/includes/config/config.rating-prompt.php#L121
+1. Init the classes - https://github.com/BoldGrid/boldgrid-backup/blob/dev/admin/class-boldgrid-backup-admin-core.php#L654-L662
+1. When an event happens, add 1 to the counter - https://github.com/BoldGrid/boldgrid-backup/blob/dev/admin/class-boldgrid-backup-admin-core.php#L1874
+1. In the Activity class' add() method, it will add a rating prompt if the threshold has been reached - https://github.com/BoldGrid/library/blob/dev/src/Library/Activity.php#L89-L91
+1. The threshold is defined in a config file like this - https://github.com/BoldGrid/boldgrid-backup/blob/dev/includes/config/config.rating-prompt.php#L121
